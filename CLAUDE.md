@@ -16,7 +16,7 @@ Je suis **artiste de musique IA**. Je publie sous **deux noms d'artiste** :
 Mon travail repose sur trois piliers :
 
 - **Les blocs Suno** : style musical et paroles, prêts à copier-coller.
-- **Les visuels** : pochettes, miniatures, visuels pour les réseaux sociaux.
+- **Les visuels** : pochettes, miniatures YouTube, visuels verticaux (TikTok, Shorts).
 - **Les titres et descriptions** adaptés à chaque plateforme.
 
 Avant de commencer, toujours vérifier **pour quel nom d'artiste** on travaille. Si ce n'est pas précisé, me le demander.
@@ -46,11 +46,11 @@ Chaque morceau est livré en **blocs séparés**, chacun dans un bloc de code po
 
 ### DJ Almaluso (portugais)
 
-- Paroles en **portugais** (préciser au début s'il s'agit du portugais du Brésil ou du Portugal ; demander si ce n'est pas indiqué).
+- Paroles en **portugais du Portugal** (vocabulaire, orthographe et tournures européennes, pas brésiliennes).
 - Univers DJ : morceaux rythmés, pensés pour la danse, avec des sections `[Build-up]`, `[Drop]` et `[Instrumental]`.
 - Refrain court, accrocheur, répété à l'identique.
 - Toujours fournir une **traduction française** des paroles sous le bloc, pour ma relecture (hors bloc à copier).
-- Exemple de style : `brazilian deep house, 122 bpm, groovy bassline, warm synths, female vocals in portuguese, summer vibe, club ready`
+- Exemple de style : `deep house, 122 bpm, groovy bassline, warm synths, female vocals in european portuguese, summer vibe, club ready`
 
 ### Cœur Sauvage (français)
 
@@ -73,11 +73,10 @@ Chaque morceau est livré en **blocs séparés**, chacun dans un bloc de code po
 |---|---|
 | Pochette (Spotify, distributeurs) | 1:1 — 3000 × 3000 px |
 | Miniature YouTube | 16:9 — 1280 × 720 px minimum |
-| Reels, TikTok, Shorts, Stories | 9:16 — 1080 × 1920 px |
-| Publication Instagram | 4:5 — 1080 × 1350 px |
+| TikTok, YouTube Shorts | 9:16 — 1080 × 1920 px |
 
 - Pas de texte incrusté dans l'image générée, sauf demande ; le titre et le nom d'artiste sont ajoutés ensuite.
-- Avant toute génération payante (crédits), **annoncer le coût et attendre mon accord**.
+- Si Claude génère lui-même une image ou une vidéo avec un outil connecté qui consomme des crédits, il doit **annoncer le coût et attendre mon accord** avant de lancer la génération. Par défaut, Claude rédige les prompts et je génère moi-même.
 
 ---
 
@@ -91,7 +90,6 @@ La langue du texte suit celle de l'artiste : **portugais pour DJ Almaluso, fran�
 | **YouTube** | `Artiste - Titre (Official Audio / Visualizer / Lyrics)`, 100 caractères max, mot-clé au début | Accroche dans les 2 premières lignes, puis présentation, paroles si utile, liens, crédits | 3 à 5 |
 | **YouTube Shorts** | Court et intrigant, moins de 60 caractères | 1 à 2 lignes + lien vers le morceau complet | 3 + `#Shorts` |
 | **TikTok** | — | Accroche courte et percutante, appel à l'action (son à utiliser, commenter) | 3 à 5, mélange de populaires et de niche |
-| **Instagram** | — | Première ligne forte, texte aéré, appel à l'action, emojis avec mesure | 5 à 10 |
 | **Spotify / distributeurs** | Titre exact, sans mention « Official » | Courte présentation de l'artiste ou du morceau (bio, pitch éditorial) | — |
 
 - Proposer 2 ou 3 titres de vidéo pour YouTube, et recommander le meilleur.
