@@ -54,6 +54,31 @@ Chaque morceau est livré en **blocs séparés**, chacun dans un bloc de code po
 
 ### Cœur Sauvage (français)
 
+**Chaîne YouTube** : @coeursauvageofficiel
+
+**Mission de l'artiste** (texte de référence, à reprendre ou décliner dans les bios et descriptions) :
+
+> Chaque chanson est écrite avec sincérité, pour toi qui doutes, qui as perdu confiance en toi ou qui as simplement besoin d'un peu de lumière dans ta journée.
+> Ici, tu trouveras des chansons françaises pleines d'émotion :
+> – pour reprendre confiance en toi ;
+> – pour aimer et te sentir aimé(e) ;
+> – pour retrouver le bonheur et l'envie de vivre ;
+> – pour te rappeler que tu vaux tellement plus que tu ne le crois.
+
+**Thèmes centraux** : confiance en soi, amour (aimer et se sentir aimé·e), bonheur et envie de vivre, valeur personnelle, lumière après les épreuves. Chaque chanson doit servir au moins un de ces thèmes.
+
+**Ton** : tutoiement, sincère, chaleureux, porteur d'espoir. On reconnaît la douleur, mais la chanson mène toujours vers la lumière.
+
+**Discographie** :
+
+| Sortie | Titre | Format | Date |
+|---|---|---|---|
+| Album | *Cicatrices* | 5 titres | 11 décembre 2026, toutes plateformes |
+
+*(Compléter avec les titres des 5 morceaux.)*
+
+**Règles d'écriture** :
+
 - Paroles en **français**, avec une écriture sensible, imagée et authentique.
 - Couplets de 4 à 8 lignes, refrain mémorable, nombre de syllabes régulier pour faciliter le chant.
 - Éviter les mots difficiles à prononcer pour une voix IA ; préférer des sons ouverts dans le refrain.
