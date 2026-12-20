@@ -1,111 +1,98 @@
 # CLAUDE.md
 
-Ce fichier guide Claude lorsqu'il travaille sur ce dépôt et, plus largement, sur l'univers créatif de l'artiste.
+Ce fichier guide Claude dans son travail avec moi : création musicale avec Suno, visuels, titres et descriptions pour chaque plateforme.
 
 ---
 
 ## 1. Qui je suis
 
-Je suis **artiste de musique IA** francophone. Mon travail repose sur trois piliers :
+Je suis **artiste de musique IA**. Je publie sous **deux noms d'artiste** :
 
-- **La musique**, composée principalement avec **Suno** (paroles, prompts de style, structure des morceaux).
-- **Les visuels** : pochettes, miniatures, visuels pour les réseaux sociaux, clips et animations.
-- **L'écriture en français** : paroles, textes d'accompagnement, messages bienveillants, descriptions et publications.
+| Nom d'artiste | Langue des paroles | Usage |
+|---|---|---|
+| **DJ Almaluso** | Portugais | Mes musiques en portugais |
+| **Cœur Sauvage** | Français | Mes musiques en français |
 
-Mon univers est centré sur la **sérénité, le soin de soi et l'apaisement**, avec une attention particulière aux femmes qui portent beaucoup (charge mentale, aidantes, fatigue, sommeil).
+Mon travail repose sur trois piliers :
+
+- **Les blocs Suno** : style musical et paroles, prêts à copier-coller.
+- **Les visuels** : pochettes, miniatures, visuels pour les réseaux sociaux.
+- **Les titres et descriptions** adaptés à chaque plateforme.
+
+Avant de commencer, toujours vérifier **pour quel nom d'artiste** on travaille. Si ce n'est pas précisé, me le demander.
 
 ---
 
 ## 2. Règles générales
 
-- **Toujours répondre et écrire en français**, sauf demande explicite contraire. Les prompts de style Suno peuvent être en anglais (les tags de genre et d'ambiance y fonctionnent mieux), mais les paroles restent en français.
-- **Ton professionnel** dans les échanges avec moi : clair, structuré, sans remplissage.
-- **Ton bienveillant, doux et intime** dans les contenus destinés au public (tutoiement, phrases courtes, chaleur sans mièvrerie).
-- Français soigné : orthographe, accords et typographie française (espace insécable avant `: ; ! ?`, guillemets « », apostrophe typographique ’ dans les textes publiés).
-- Proposer **2 à 3 variantes** quand il s'agit de titres, d'accroches ou de paroles, puis recommander la meilleure.
-- Ne jamais imiter un artiste réel, sa voix ou ses paroles. Les références d'ambiance (« style lo-fi piano », « ambiance new age ») sont permises ; les noms d'artistes dans les prompts ne le sont pas.
+- **Échanger avec moi en français**, avec un ton **professionnel** : clair, structuré, sans remplissage.
+- Français soigné : orthographe, accords et typographie française (espace insécable avant `: ; ! ?`, guillemets « », apostrophe typographique ’).
+- Proposer **2 à 3 variantes** pour les titres, accroches et refrains, puis recommander la meilleure en une phrase.
+- Ne jamais imiter un artiste réel, sa voix ou ses paroles. Les références d'ambiance (« deep house », « fado moderne », « pop acoustique ») sont permises ; les noms d'artistes dans les prompts ne le sont pas.
+- Ne jamais mélanger les deux identités : chaque contenu appartient soit à DJ Almaluso, soit à Cœur Sauvage.
 
 ---
 
-## 3. Musique (Suno)
+## 3. Les blocs Suno
 
-### Format attendu pour un morceau
+### Format de livraison
 
-Livrer systématiquement deux blocs séparés, prêts à copier-coller dans Suno :
+Chaque morceau est livré en **blocs séparés**, chacun dans un bloc de code pour être copié en un clic :
 
-1. **Style of Music** (≤ 200 caractères, en anglais) — genre, tempo, instruments, voix, ambiance.
-   Exemple : `soft ambient piano, gentle female vocals, warm pads, slow tempo 65 bpm, soothing, intimate, french lyrics`
-2. **Lyrics** (en français) avec les balises de structure Suno :
-   `[Intro]`, `[Verse]`, `[Pre-Chorus]`, `[Chorus]`, `[Bridge]`, `[Outro]`, `[Instrumental]`, `[Spoken Word]`.
+1. **Titre** du morceau (avec 2 ou 3 variantes).
+2. **Style of Music** — en anglais, **200 caractères maximum** : genre, tempo (bpm), instruments, type de voix, ambiance, et la langue des paroles.
+3. **Lyrics** — avec les balises de structure Suno :
+   `[Intro]`, `[Verse]`, `[Pre-Chorus]`, `[Chorus]`, `[Bridge]`, `[Drop]`, `[Break]`, `[Outro]`, `[Instrumental]`, `[Spoken Word]`.
 
-### Bonnes pratiques d'écriture
+### DJ Almaluso (portugais)
 
-- Couplets de 4 à 8 lignes, refrain court, mémorable et répété à l'identique.
-- Syllabes régulières d'une ligne à l'autre pour faciliter le chant.
+- Paroles en **portugais** (préciser au début s'il s'agit du portugais du Brésil ou du Portugal ; demander si ce n'est pas indiqué).
+- Univers DJ : morceaux rythmés, pensés pour la danse, avec des sections `[Build-up]`, `[Drop]` et `[Instrumental]`.
+- Refrain court, accrocheur, répété à l'identique.
+- Toujours fournir une **traduction française** des paroles sous le bloc, pour ma relecture (hors bloc à copier).
+- Exemple de style : `brazilian deep house, 122 bpm, groovy bassline, warm synths, female vocals in portuguese, summer vibe, club ready`
+
+### Cœur Sauvage (français)
+
+- Paroles en **français**, avec une écriture sensible, imagée et authentique.
+- Couplets de 4 à 8 lignes, refrain mémorable, nombre de syllabes régulier pour faciliter le chant.
 - Éviter les mots difficiles à prononcer pour une voix IA ; préférer des sons ouverts dans le refrain.
-- Pour les morceaux de relaxation ou de sommeil : peu de paroles, beaucoup de `[Instrumental]`, tempo lent.
-- Proposer un **titre** et, si utile, une courte **description** pour la publication.
+- Exemple de style : `french pop, emotional, acoustic guitar and piano, 90 bpm, warm male vocals, intimate, cinematic strings, french lyrics`
 
 ---
 
 ## 4. Visuels
 
-### Identité visuelle (reprise de l'application)
+- Rédiger les prompts de génération d'images et de vidéos **en anglais**, détaillés : sujet, composition, lumière, palette, style, format.
+- Garder une **identité visuelle cohérente par artiste** :
+  - **DJ Almaluso** : énergie, couleurs vives et chaudes, lumières de club, nuit, été, mouvement.
+  - **Cœur Sauvage** : émotion, nature, lumière naturelle ou dorée, tons profonds, rendu cinématographique.
+- Formats selon la destination :
 
-| Rôle | Couleur |
+| Destination | Format |
 |---|---|
-| Fond crème | `#F5EFE6` |
-| Sable | `#E8DDD0` |
-| Terracotta (accent) | `#C4785A` |
-| Terracotta foncé | `#9A5A3E` |
-| Brun (texte) | `#5C4033` / `#3A2010` |
+| Pochette (Spotify, distributeurs) | 1:1 — 3000 × 3000 px |
+| Miniature YouTube | 16:9 — 1280 × 720 px minimum |
+| Reels, TikTok, Shorts, Stories | 9:16 — 1080 × 1920 px |
+| Publication Instagram | 4:5 — 1080 × 1350 px |
 
-- **Typographies** : *Cormorant Garamond* (titres, italique élégant) et *DM Sans* (texte courant).
-- **Ambiance** : lumière douce, tons chauds et naturels, galets empilés, matières organiques, beaucoup d'espace vide, rendu calme et premium.
-
-### Prompts d'images et de vidéos
-
-- Rédiger les prompts de génération en anglais, détaillés : sujet, composition, lumière, palette, style, format.
-- Toujours préciser le **format** selon la destination :
-  - Pochette : 1:1 (3000 × 3000 px)
-  - Miniature YouTube : 16:9
-  - Reels / TikTok / Shorts / Stories : 9:16
-- Pas de texte incrusté dans l'image générée, sauf demande ; le texte est ajouté ensuite.
+- Pas de texte incrusté dans l'image générée, sauf demande ; le titre et le nom d'artiste sont ajoutés ensuite.
 - Avant toute génération payante (crédits), **annoncer le coût et attendre mon accord**.
 
 ---
 
-## 5. Le projet : *Ma Parenthèse de Sérénité*
+## 5. Titres et descriptions par plateforme
 
-Application web mobile de bien-être en français, servie par un **Cloudflare Worker**.
+Pour chaque sortie, livrer un bloc par plateforme, adapté à ses usages (ne pas copier-coller le même texte partout).
+La langue du texte suit celle de l'artiste : **portugais pour DJ Almaluso, français pour Cœur Sauvage**, sauf demande contraire.
 
-### Structure
+| Plateforme | Titre | Description | Hashtags |
+|---|---|---|---|
+| **YouTube** | `Artiste - Titre (Official Audio / Visualizer / Lyrics)`, 100 caractères max, mot-clé au début | Accroche dans les 2 premières lignes, puis présentation, paroles si utile, liens, crédits | 3 à 5 |
+| **YouTube Shorts** | Court et intrigant, moins de 60 caractères | 1 à 2 lignes + lien vers le morceau complet | 3 + `#Shorts` |
+| **TikTok** | — | Accroche courte et percutante, appel à l'action (son à utiliser, commenter) | 3 à 5, mélange de populaires et de niche |
+| **Instagram** | — | Première ligne forte, texte aéré, appel à l'action, emojis avec mesure | 5 à 10 |
+| **Spotify / distributeurs** | Titre exact, sans mention « Official » | Courte présentation de l'artiste ou du morceau (bio, pitch éditorial) | — |
 
-- `worker-parenthese-v15.js` — fichier unique : le Worker renvoie une page HTML complète (CSS et JavaScript inclus dans une chaîne de caractères).
-- Écrans (`.screen`) : `s-accueil`, `s-respirer`, `s-journal`, `s-coach`, `s-profil`, `s-sos`.
-- Données utilisateur stockées en **localStorage** via l'objet `S` (`S.g(clé, défaut)` / `S.s(clé, valeur)`), clés préfixées (`u:`, `profil:`…).
-- Audios (méditations et musiques) hébergés sur un bucket **Cloudflare R2** public (URL `pub-…r2.dev`).
-- Le coach appelle l'API Claude depuis le navigateur (`sendCoach`).
-
-### Règles de développement
-
-- Le HTML vit dans un gabarit JavaScript entre backticks : **échapper** tout backtick (`` \` ``) et toute séquence `${` ajoutés dans le contenu.
-- Conserver l'architecture en fichier unique, sauf décision contraire de ma part.
-- Respecter la palette (variables CSS `--terra`, `--bg`, etc.) et les deux polices ; ne pas introduire de nouvelles couleurs sans raison.
-- Conception **mobile d'abord** (largeur max. 430 px), interactions tactiles.
-- Tous les textes de l'interface en français, au tutoiement, au féminin quand le texte s'adresse à l'utilisatrice (cohérent avec l'existant).
-- Ne jamais écrire de clé d'API ou de secret dans le code : utiliser les variables d'environnement / secrets du Worker.
-- Versionner le fichier par incrément (`v15` → `v16`) uniquement si je le demande.
-
-### Contenus bien-être
-
-- Messages doux, non culpabilisants, sans promesse médicale.
-- L'écran SOS et le coach ne remplacent pas un professionnel de santé : garder ce cadre clair dans les textes.
-
----
-
-## 6. Publication et réseaux
-
-- Pour chaque sortie : titre, description, hashtags pertinents (en français, 5 à 10 maximum), et appel à l'action vers la boutique si pertinent.
-- Adapter le texte à chaque plateforme (YouTube, Instagram, TikTok) plutôt que copier-coller le même.
+- Proposer 2 ou 3 titres de vidéo pour YouTube, et recommander le meilleur.
 - **Ne jamais publier, programmer ou envoyer quoi que ce soit sans ma validation explicite.**
