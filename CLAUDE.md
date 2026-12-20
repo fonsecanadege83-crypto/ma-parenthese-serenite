@@ -75,7 +75,11 @@ Chaque morceau est livré en **blocs séparés**, chacun dans un bloc de code po
 |---|---|---|---|
 | Album | *Cicatrices* | 5 titres | 11 décembre 2026, toutes plateformes |
 
-*(Compléter avec les titres des 5 morceaux.)*
+Titres de l'album *Cicatrices* : **Cicatrices**, **Larmes Cachées**, **Le Doute**, **Ma Valeur**, **Debout**.
+Titre phare (meilleurs résultats YouTube en décembre 2026) : **Larmes Cachées**, avec son clip officiel.
+
+**Format des titres YouTube (versions longues)** : `Titre – Cœur Sauvage | accroche émotionnelle (Clip officiel si c'est un clip)`.
+Toujours écrire « Cœur » avec le « œ ». Les accroches qui marchent le mieux sont des questions ou des phrases dans lesquelles l'auditrice se reconnaît (« Tu caches tes larmes ? »).
 
 **Règles d'écriture** :
 
